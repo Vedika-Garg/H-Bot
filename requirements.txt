@@ -1,0 +1,17 @@
+fastapi>=0.115,<1
+uvicorn>=0.30
+streamlit>=1.40
+requests>=2.32
+sqlalchemy>=2.0
+psycopg[binary]>=3.2
+pydantic>=2.9
+python-dotenv>=1.0
+pymongo>=4.10
+sentence-transformers>=3.2
+pypdf>=5.0
+langchain-core>=0.3
+langchain-groq>=0.2
+langchain-google-genai>=2.0
+langgraph>=0.2
+langgraph-checkpoint-sqlite>=2.0
+pytest>=8.0
